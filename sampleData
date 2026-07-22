@@ -1,0 +1,215 @@
+*** Faculty Data ***
+{
+    "username": "arijit.banerjee",
+    "emailId": "arijit.banerjee@college.edu",
+    "password": "arijit123",
+    "roles": ["FACULTY"],
+    "status": "VERIFIED",
+    "firstName": "Arijit",
+    "lastName": "Banerjee",
+    "yearsOfExperience": 8,
+    "qualification": "M.Tech in Computer Science",
+    "contactNumber": "9876543210",
+    "address": "Dum Dum, Kolkata",
+    "joiningDate": "2020-07-10T10:00:00Z"
+  }
+
+  {
+      "username": "sutanuka.roy",
+      "emailId": "sutanuka.roy@college.edu",
+      "password": "sutanuka123",
+      "roles": ["FACULTY"],
+      "status": "VERIFIED",
+      "firstName": "Sutanuka",
+      "lastName": "Roy",
+      "yearsOfExperience": 12,
+      "qualification": "PhD in Mathematics",
+      "contactNumber": "9163457782",
+      "address": "Salt Lake, Kolkata",
+      "joiningDate": "2016-08-01T09:00:00Z"
+    }
+
+    {
+        "username": "partha.sengupta",
+        "emailId": "partha.sengupta@college.edu",
+        "password": "partha123",
+        "roles": ["FACULTY"],
+        "status": "VERIFIED",
+        "firstName": "Partha",
+        "lastName": "Sengupta",
+        "yearsOfExperience": 5,
+        "qualification": "M.Sc in Physics",
+        "contactNumber": "9007654432",
+        "address": "Behala, Kolkata",
+        "joiningDate": "2022-01-15T12:00:00Z"
+      }
+
+      {
+          "username": "subhajit.ghosh",
+          "emailId": "subhajit.ghosh@college.edu",
+          "password": "subhajit123",
+          "roles": ["FACULTY"],
+          "status": "VERIFIED",
+          "firstName": "Subhajit",
+          "lastName": "Ghosh",
+          "yearsOfExperience": 10,
+          "qualification": "M.Tech in Electronics",
+          "contactNumber": "9533219910",
+          "address": "Ballygunge, Kolkata",
+          "joiningDate": "2018-11-05T08:45:00Z"
+        }
+
+*** Student Data ***
+{
+  "username": "rahul.sen",
+  "emailId": "rahul.sen@example.com",
+  "password": "rahul123",
+  "roles": ["STUDENT"],
+  "status": "VERIFIED",
+
+  "firstName": "Rahul",
+  "lastName": "Sen",
+  "phoneNo": "9876543210",
+  "fatherName": "Arun Sen",
+  "motherName": "Maya Sen",
+  "address": "Kolkata, West Bengal",
+  "dateOfBirth": "2004-07-15T00:00:00Z",
+  "pfpUrl": "https://example.com/pfp/rahul.png"
+}
+
+{
+  "username": "priya.dey",
+  "emailId": "priya.dey@example.com",
+  "password": "priya123",
+  "roles": ["STUDENT"],
+  "status": "VERIFIED",
+
+  "firstName": "Priya",
+  "lastName": "Dey",
+  "phoneNo": "9900123456",
+  "fatherName": "Subhash Dey",
+  "motherName": "Rekha Dey",
+  "address": "Salt Lake, Kolkata",
+  "dateOfBirth": "2005-02-20T00:00:00Z",
+  "pfpUrl": "https://example.com/pfp/priya.png"
+}
+
+{
+  "username": "arindam.roy",
+  "emailId": "arindam.roy@example.com",
+  "password": "arindam123",
+  "roles": ["STUDENT"],
+  "status": "PENDING",
+
+  "firstName": "Arindam",
+  "lastName": "Roy",
+  "phoneNo": "9123456780",
+  "fatherName": "Bijoy Roy",
+  "motherName": "Sutapa Roy",
+  "address": "Howrah, West Bengal",
+  "dateOfBirth": "2003-11-10T00:00:00Z",
+  "pfpUrl": "https://example.com/pfp/arindam.png"
+}
+
+{
+  "username": "sunita.paul",
+  "emailId": "sunita.paul@example.com",
+  "password": "sunita123",
+  "roles": ["STUDENT"],
+  "status": "VERIFIED",
+
+  "firstName": "Sunita",
+  "lastName": "Paul",
+  "phoneNo": "9876001122",
+  "fatherName": "Gopal Paul",
+  "motherName": "Anita Paul",
+  "address": "Ballygunge, Kolkata",
+  "dateOfBirth": "2004-05-01T00:00:00Z",
+  "pfpUrl": "https://example.com/pfp/sunita.png"
+}
+
+{
+  "username": "akash.mondal",
+  "emailId": "akash.mondal@example.com",
+  "password": "akash123",
+  "roles": ["STUDENT"],
+  "status": "VERIFIED",
+
+  "firstName": "Akash",
+  "lastName": "Mondal",
+  "phoneNo": "9831002233",
+  "fatherName": "Harish Mondal",
+  "motherName": "Kamala Mondal",
+  "address": "Barasat, Kolkata",
+  "dateOfBirth": "2005-09-23T00:00:00Z",
+  "pfpUrl": "https://example.com/pfp/akash.png"
+}
+
+{
+  "username": "vicky.sharma",
+  "emailId": "vicky.sharma@example.com",
+  "password": "vicky123",
+  "roles": ["STUDENT"],
+  "status": "VERIFIED",
+
+  "firstName": "Vicky",
+  "lastName": "Sharma",
+  "phoneNo": "9811223344",
+  "fatherName": "Rajesh Sharma",
+  "motherName": "Anita Sharma",
+  "address": "New Town, Kolkata",
+  "dateOfBirth": "2003-03-18T00:00:00Z",
+  "pfpUrl": "https://example.com/pfp/vicky.png"
+}
+
+{
+  "username": "mousumi.ghosh",
+  "emailId": "mousumi.ghosh@example.com",
+  "password": "mousumi123",
+  "roles": ["STUDENT"],
+  "status": "VERIFIED",
+
+  "firstName": "Mousumi",
+  "lastName": "Ghosh",
+  "phoneNo": "9830099001",
+  "fatherName": "Sukumar Ghosh",
+  "motherName": "Rina Ghosh",
+  "address": "Kalyani, West Bengal",
+  "dateOfBirth": "2004-10-05T00:00:00Z",
+  "pfpUrl": "https://example.com/pfp/mousumi.png"
+}
+
+{
+  "username": "sayan.dutta",
+  "emailId": "sayan.dutta@example.com",
+  "password": "sayan123",
+  "roles": ["STUDENT"],
+  "status": "PENDING",
+
+  "firstName": "Sayan",
+  "lastName": "Dutta",
+  "phoneNo": "9800332211",
+  "fatherName": "Tapas Dutta",
+  "motherName": "Jhuma Dutta",
+  "address": "Rajarhat, Kolkata",
+  "dateOfBirth": "2005-12-08T00:00:00Z",
+  "pfpUrl": "https://example.com/pfp/sayan.png"
+}
+
+{
+  "username": "anushka.saha",
+  "emailId": "anushka.saha@example.com",
+  "password": "anushka123",
+  "roles": ["STUDENT"],
+  "status": "VERIFIED",
+
+  "firstName": "Anushka",
+  "lastName": "Saha",
+  "phoneNo": "9877112233",
+  "fatherName": "Prabir Saha",
+  "motherName": "Purnima Saha",
+  "address": "Behala, Kolkata",
+  "dateOfBirth": "2004-04-10T00:00:00Z",
+  "pfpUrl": "https://example.com/pfp/anushka.png"
+}
+
